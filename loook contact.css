@@ -1,0 +1,251 @@
+body {
+    font-family: 'Poppins';
+}
+
+.container {
+    max-width: 1200px;
+    margin: 30px auto 0;
+    padding: 0 20px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero {
+    margin-bottom: 50px;
+}
+
+.right {
+    display: flex;
+    gap: 40px;
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: none;
+    border: none;
+    font-size: 16px;
+    font-family: 'Poppins';
+    color: #292929;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    color: #C00A27;
+    transform: scale(1.05);
+}
+
+nav a {
+    font-size: 16px;
+    text-decoration: none;
+    color: #292929;
+    margin-right: 20px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #f0f0f0;
+    color: #C00A27;
+}
+
+.active {
+    background-color: #C00A27;
+    padding: 6px 12px;
+    color: #ffffff;
+    border-radius: 100px;
+    font-weight: 600;
+}
+
+.layout {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    margin-top: 70px;
+}
+
+.contact h1 {
+    font-size: 50px;
+    color: #C00A27;
+    margin: 0;
+}
+
+.contact p {
+    font-size: 16px;
+    color: #292929;
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+
+.call-centr {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 50px;
+    margin-bottom: 16px;
+}
+.call-centr p {
+    margin: 0;
+}
+
+.contact-item{
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    font-size: 16px;
+    color: #292929;
+    margin: 0;
+}
+.contact-item p {
+    margin: 0;
+}
+
+.email{
+    display: flex;
+    align-items: center;
+    margin-top: 16px;
+    margin-bottom: 16px;
+    justify-content: space-between;
+}
+.email div{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 16px;
+    margin: 0;
+}
+.email p {
+    margin: 0;
+}
+
+.working-hours{
+    display: flex;
+    align-items: center;
+    margin-top: 16px;
+    margin-bottom: 16px;
+    justify-content: space-between;
+}
+.working-hours div{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 16px;
+    margin: 0;
+}
+.working-hours p {
+    margin: 0;
+}
+
+.adress{
+    display: flex;
+    align-items: center;
+    margin-top: 16px;
+    margin-bottom: 16px;
+    justify-content: space-between;
+}
+.adress div{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 16px;
+    margin: 0;
+}
+.adress p {
+    margin: 0;
+}
+
+.map h1{
+    font-size: 50px;
+    color: #C00A27;
+    margin: 0;
+}
+.map img{
+    margin-top: 20px;
+
+}
+div.map {
+   display: flex;
+}
+.map-controls{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 100px;
+    margin-left:500px;
+    position: absolute;
+}
+.map-controls button{
+    background-color: #C00A27;
+    color: #ffffff;
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+}
+
+
+footer {
+    background-color: #C00A27;
+    margin-top: 50px;
+}
+
+.container-footer {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    gap: 20px;
+}
+
+.info2 {
+    font-size: 16px;
+    color: #ffffff;
+    font-weight: 400;
+    margin-top: 12px;
+    margin-bottom: 0;
+}
+
+.layaut {
+    display: flex;
+    gap: 60px;
+    margin-top: 16px;
+    align-content: center;
+}
+
+.social {
+    display: flex;
+    gap: 12px;
+    color: #ffffff;
+    align-items: center;
+}
+
+.pages a {
+    text-decoration: none;
+    color: #ffffff;
+    margin-right: 30px;
+    font-size: 16px;
+}
+
+hr {
+    margin-top: 16px;
+}
+
+.faq {
+    display: flex;
+    gap: 16px;
+}
+
+.faq1 {
+    font-size: 14px;
+    color: #ffffff;
+    font-family: 'poppins';
+    font-weight: 400;
+    margin: 0;
+}

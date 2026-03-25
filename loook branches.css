@@ -1,0 +1,255 @@
+body {
+    font-family: 'Poppins';
+    background-color: #ffffff;
+}
+.container{
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+.layout1{
+    display: flex;
+    align-content: center;
+    justify-content: space-between;
+}
+nav a{
+    text-decoration: none;
+    color: #292929;
+    font-size: 16px;
+    font-family: 'Poppins';
+    margin: 0;
+    margin-right: 30px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    color: #C00A27;
+    font-weight: 500;
+}
+.active {
+    background-color: #C00A27;
+    padding: 6px 12px;
+    color: #ffffff;
+    border-radius: 100px;
+    font-weight: 500;
+}
+.right {
+    display: flex;
+    gap: 40px;
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: none;
+    border: none;
+    font-size: 16px;
+    font-family: 'Poppins';
+    color: #292929;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    color: #C00A27;
+    transform: scale(1.05);
+}
+
+.layout3{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 100px;
+    align-items: center;
+}
+.layout3 h1{
+    font-size: 50px;
+    color: #C00A27;
+    margin: 0;
+}
+.layout4 button{
+    font-size: 20px;
+    font-weight: 500;
+    border: none;
+    width:73px;
+    height: 30px;
+    border-radius: 100px;
+    margin-left: 20px;
+    align-items: center;
+    background-color: #e4e0e0;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.layout4 button:hover {
+    background-color: #d4d0d0;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+button.active1{
+    background-color: #C00A27;
+    color: #ffffff;
+}
+.layoutcards{
+    margin-top: 20px;
+    grid-template-columns: repeat(3, 1fr);
+    display: grid;
+    justify-content: space-between;
+    gap: 30px;
+}
+.card{
+    width: 338px;
+    height: 142px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    border-radius: 10px;
+}
+.adress{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+.adress2{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.adress2 p{
+    font-size: 18px;
+    color: #292929;
+    margin: 0;
+}
+.filiol{
+    font-size: 16px;
+    color: #ffffff;
+    font-weight: 500;
+    width: 30px;
+    height: 30px;
+    border-radius: 50px;
+    background-color: #FECC00;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.info{
+    font-size: 16px;
+    color: #292929;
+    margin: 0;
+    margin-top:10px;
+}
+.btnmore{
+    background-color: #C00A27;
+    color: #ffffff;
+    border: none;
+    width: 77px;
+    height: 26px;
+    border-radius: 100px;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btnmore:hover {
+    background-color: #a00820;
+    transform: scale(1.08);
+    box-shadow: 0 4px 12px rgba(192, 10, 39, 0.3);
+}
+.cards-vacan .card{
+    width: 394px;
+    height: 500px;
+    padding: 20px;
+}
+.check{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+
+}
+.check p{
+    margin: 0;
+    font-size: 16px;
+    color: #292929;
+}
+.card h4{
+    font-size: 24px;
+    margin: 0;
+    margin-bottom: 20px;
+    color: #292929;
+}
+.cards-vacan{
+    display: flex;
+    gap: 20px;
+}
+.layout5 h1{
+    font-size: 50px;
+    color: #C00A27;
+    margin: 0;
+    margin-top: 100px;
+}
+
+footer {
+    background-color: #C00A27;
+    margin-top: 50px;
+}
+
+.container-footer {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    gap: 20px;
+}
+
+.info2 {
+    font-size: 16px;
+    color: #ffffff;
+    font-weight: 400;
+    margin-top: 12px;
+    margin-bottom: 0;
+}
+
+.layaut {
+    display: flex;
+    gap: 60px;
+    margin-top: 16px;
+    align-content: center;
+}
+
+.social {
+    display: flex;
+    gap: 12px;
+    color: #ffffff;
+    align-items: center;
+}
+
+.pages a {
+    text-decoration: none;
+    color: #ffffff;
+    margin-right: 30px;
+    font-size: 16px;
+}
+
+hr {
+    margin-top: 16px;
+}
+
+.faq {
+    display: flex;
+    gap: 16px;
+}
+
+.faq1 {
+    font-size: 14px;
+    color: #ffffff;
+    font-family: 'poppins';
+    font-weight: 400;
+    margin: 0;
+}

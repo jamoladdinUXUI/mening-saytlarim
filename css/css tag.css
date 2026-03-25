@@ -1,0 +1,44 @@
+Teg selector
+h1{
+color: blue;
+}
+
+Class selector class barilsa shundab yoziladi
+.text{
+color: red;
+}
+
+Matn rangini o'zgartirish
+p{
+color: red;
+}
+
+Fon rang berish
+body{
+background-color: #f5f5f5;
+}
+
+Element fonini o'zgartirish
+div{
+background-color: yellow;
+}
+
+Fon rasmi qo'shish
+body{
+background-image: url("image.jpg");
+}
+
+Fon rasmini ekran bo'ylab qilish
+body{
+background-image: url("image.jpg");
+background-size: cover;
+background-position: center;
+}
+
+Matn o'lchami — font-size
+Shrift turi — font-family
+Matnni joylash — text-align
+Qatorlar orasidagi masofa — line-height
+shriftning qalinligini - font-weight
+margin: top right bottom left {margin bariljakda shundab bariladi yani margin: 0 0 0 0 berda 4ta 0 chap yuqori ong pastki chap}
+botton olchammi - padding 12px 24px dagi 
